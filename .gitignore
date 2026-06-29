@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ray / Optuna run artifacts (these are large and regenerable — don't commit)
+ray_results/
+*_optimization_results.csv
+*.db
+optuna_study.db
+tensorboard_*/
+*_checkpoints/
+*_best_checkpoint/
+
+# Model artifacts (large binary files — store in Drive/cloud storage, not git)
+*.zip
+*.pt
+*.pth
+
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
+
+# Output figures (regenerate via scripts; don't bloat the repo)
+# Comment out the next line if you DO want figures tracked in git
+# Figures/

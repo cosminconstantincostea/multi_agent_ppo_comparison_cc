@@ -1,0 +1,32 @@
+# Core RL environment
+CityLearn==2.2.0
+nrel-pysam
+
+# Single-agent RL (PPO)
+stable-baselines3
+
+# Multi-agent RL (IPPO, IPPO-SP, MAPPO)
+ray[tune]>=2.5
+pettingzoo
+lz4
+
+# Hyperparameter optimization
+optuna
+plotly
+
+# Logging / visualization
+tensorboard
+matplotlib
+seaborn
+
+# Data
+numpy
+pandas
+psutil
+
+# Deep learning backend (used directly by MAPPOTorchRLModule)
+torch
+
+# Notebook/dev utilities (only needed if still running any .ipynb files)
+# jupyter
+# ipywidgets
